@@ -209,6 +209,13 @@ html{overflow-x:hidden}
 .appscan{display:flex;justify-content:center}
 .qrcard{background:#fff;color:var(--ink);border-radius:22px;padding:22px 22px 18px;width:100%;max-width:280px;box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
 .qrcard .qr{display:block;width:100%;height:auto}
+/* 11 Dec 2026: the app is offered after WhatsApp is connected; this card shows the order. */
+.appsteps>strong{display:block;font-size:15px;margin-bottom:12px}
+.appsteps ol{margin:0;padding:0;list-style:none;counter-reset:st;display:grid;gap:12px}
+.appsteps li{counter-increment:st;display:grid;grid-template-columns:28px 1fr;column-gap:10px;font-size:14px;line-height:1.4}
+.appsteps li::before{content:counter(st);grid-row:1/3;width:28px;height:28px;border-radius:50%;background:#1f6b52;color:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.appsteps li b{color:var(--ink)}
+.appsteps li span{color:#5b6b66;font-size:13px}
 .qrtext{margin-top:14px;text-align:center}
 .qrtext strong{display:block;font-family:'Space Grotesk';font-size:15px;color:var(--navy)}
 .qrtext span{display:block;font-size:13px;color:var(--slate);margin-top:4px}

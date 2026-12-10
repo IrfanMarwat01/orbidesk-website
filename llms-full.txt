@@ -101,14 +101,14 @@ per month
 Assumes 30% of missed conversations become bookings. An estimate, not a guarantee.
 ● The OrbiDesk app
 ### Your clinic's AI WhatsApp receptionist, in your pocket
-Install the OrbiDesk dashboard on your phone or computer. Follow every patient conversation, booking and lead from its own app window, one tap from your home screen.
+Once your clinic's WhatsApp is connected, your dashboard offers the OrbiDesk app for your phone or computer. Follow every patient conversation, booking and lead from its own app window, one tap from your home screen.
 - iPhone & iPad
 - Android
 - Windows & Mac
-Get the app
+Onboard your clinic
 Open the dashboard
 Free with your OrbiDesk account. Nothing to download from an app store.
-Scan to install on your phone Point your phone's camera at the code.
+How you get the app 1. Onboard your clinic: add your clinic, doctors and hours. 2. Connect WhatsApp: done in your browser, through Meta's official sign-up. 3. Install the app: your dashboard offers it right after WhatsApp is connected.
 ● FAQ
 ### Questions clinics ask us
 Does it use my clinic's own WhatsApp number?
