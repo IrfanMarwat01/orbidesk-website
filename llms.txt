@@ -11,7 +11,7 @@ OrbiDesk AI is deeply tuned for complex specialty workflows (dental, dermatology
 - [Pricing](https://orbideskai.com/pricing): plans are tailored to each clinic; book a free demo. Includes a revenue-recovery calculator.
 
 ## Company
-- [About](https://orbideskai.com/about): founder and mission.
+- [About](https://orbideskai.com/about): mission and values.
 - [FAQ](https://orbideskai.com/faq): setup, data safety, languages, WhatsApp number.
 - [Contact / book a demo](https://orbideskai.com/contact): help@orbideskai.com
 
