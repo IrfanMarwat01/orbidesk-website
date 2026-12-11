@@ -43,7 +43,7 @@ Speaks every language Replies in each patient's own language, switching automati
 🩺
 Built for clinics Designed around how clinics book, remind and follow up.
 PURPOSE-BUILT FOR:
-🦷 Dental ✨ Dermatology 💉 Cosmetic 🪞 Plastic Surgery 🦵 Physiotherapy
+🦷 All Dental Speciality Clinics ✨ Dermatology Clinics 💉 Aesthetics and Cosmetics Centers 🪞 Plastic Surgery Clinics 🦵 Physiotherapy Centers + Specialist clinics
 ● The problem
 ### Every missed message is a lost patient
 Clinics lose bookings every day to slow replies, missed calls, and no-shows. Your front desk can't be everywhere — OrbiDesk AI can.
@@ -83,11 +83,12 @@ Multilingual AI Automatically replies in the patient's language, and switches th
 Analytics & Knowledge Base Add docs, PDFs, and text about your clinic — then see all your operations and stats inside the same Admin Dashboard.
 ● Use cases
 ### Tailored to your specialty
-🦷 Dental
-✨ Dermatology
-💉 Cosmetic
-🪞 Plastic Surgery
-🦵 Physiotherapy
+🦷 All Dental Speciality Clinics
+✨ Dermatology Clinics
+💉 Aesthetics and Cosmetics Centers
+🪞 Plastic Surgery Clinics
+🦵 Physiotherapy Centers
+Also works for specialist clinics in medicine, surgery, and women and children's health. See the full list
 ● See your ROI
 ### How much revenue are you leaving on the table?
 Patients messaging per day 40
@@ -264,12 +265,12 @@ Use Cases — OrbiDesk AI for Dental, Derma & Every Clinic
 ● Use cases
 ## Tuned to your specialty
 OrbiDesk AI adapts to the way your specific clinic works — the questions patients ask, the appointments they book, and the follow-ups that protect your revenue.
-🦷 Dental
-✨ Dermatology
-💉 Cosmetic
-🪞 Plastic Surgery
-🦵 Physiotherapy
-🦷 Dental clinics
+🦷 All Dental Speciality Clinics
+✨ Dermatology Clinics
+💉 Aesthetics and Cosmetics Centers
+🪞 Plastic Surgery Clinics
+🦵 Physiotherapy Centers
+🦷 All dental speciality clinics
 #### Fill the chair, cut the no-shows
 Dental patients message at all hours to ask about cleanings, braces, pain, and pricing. OrbiDesk answers within seconds, books the slot, and reminds them before the visit — so your chairs stay full.
 Problem After-hours pain enquiries go unanswered until morning — and those patients often book elsewhere.
@@ -289,7 +290,7 @@ Done ✅ Saturday, 12 PM. I'll remind you a day before.
 Derma clinics run on enquiries — acne, scars, laser, anti-ageing. OrbiDesk answers common questions from your knowledge base and turns interest into booked consultations before it goes cold.
 Problem Enquiries about acne or skin treatments cool off before busy staff can reply.
 OrbiDesk AI Solution Every enquiry answered the moment it lands and guided to a consultation.
-💉 Cosmetic & aesthetic centers
+💉 Aesthetics and cosmetics centers
 #### High-value bookings, handled with care
 Aesthetic patients expect fast, discreet, confident answers. OrbiDesk responds within seconds to enquiries about treatments and pricing, follows up on unbooked enquiries, and books consultations — while keeping every conversation on-brand.
 Problem High-intent leads are lost to slow replies and a busy front desk.
@@ -319,8 +320,33 @@ I missed yesterday's session. Can I reschedule?
 No problem. Wednesday 6 PM or Thursday 11 AM?
 Thursday
 Moved ✅ Thursday, 11 AM. Keep going, you're doing well!
-### Whatever your specialty, OrbiDesk fits
-Book a free demo and we'll tailor it to your clinic's exact workflow.
+● Specialist clinics
+### Works for specialist clinics too
+OrbiDesk answers patients on WhatsApp, books consultations, review visits and tests, sends reminders, and recalls patients who are due back. It runs on your clinic's own services, prices, doctors and hours.
+#### Medicine
+Consultations, review visits and test booking
+General medicine
+Family medicine
+Endocrinology and diabetes
+Gastroenterology and hepatology
+Rheumatology
+Pulmonology
+Nephrology
+Neurology and clinical neurophysiology
+#### Surgery
+Consultation first, then surgery and post-op follow-ups
+Ophthalmology
+ENT
+Orthopaedics and sports medicine
+General and bariatric surgery
+Urology
+#### Women and children
+Visit series, reminders and privacy
+Gynaecology and fertility
+Paediatrics
+OrbiDesk handles communication, booking and follow-ups. It never diagnoses, gives medical advice, handles emergencies or delivers reports.
+### Your speciality not listed? Book a demo
+We'll go through your clinic's workflow with you and show OrbiDesk handling it.
 Book a Free Demo →
 
 
@@ -400,7 +426,9 @@ Clear answers about features, setup, security, and how OrbiDesk AI runs your cli
 What is OrbiDesk AI?
 OrbiDesk AI is a WhatsApp AI receptionist built specifically for clinics. It handles patient conversations, books appointments, sends reminders and follows up on missed visits and enquiries, automatically, 24/7, directly inside WhatsApp. No new app for patients to download, and no extra reception staff to hire.
 Who is OrbiDesk AI built for?
-OrbiDesk AI is built for specialized clinics — dental clinics, dermatology clinics, aesthetic/cosmetic centers, plastic surgery clinics, and physiotherapy centers — from single-doctor practices to clinics with several doctors.
+OrbiDesk AI is built for specialized clinics — clinics across all dental specialities, dermatology clinics, aesthetics and cosmetics centers, plastic surgery clinics, and physiotherapy centers — from single-doctor practices to clinics with several doctors.
+Does OrbiDesk work for my speciality?
+Yes, if your clinic works by appointment. Besides dental clinics, dermatology clinics, aesthetics and cosmetics centers, plastic surgery clinics and physiotherapy centers, OrbiDesk works for specialist clinics in medicine (general medicine, family medicine, endocrinology and diabetes, gastroenterology and hepatology, rheumatology, pulmonology, nephrology, neurology and clinical neurophysiology), surgery (ophthalmology, ENT, orthopaedics and sports medicine, general and bariatric surgery, urology) and women and children's health (gynaecology and fertility, paediatrics). It answers patients, books consultations, review visits and tests, sends reminders and recalls patients who are due back. It does not diagnose, give medical advice, handle emergencies or deliver reports.
 Is OrbiDesk AI a medical or diagnostic tool?
 No. OrbiDesk AI is strictly a clinic communication and automation platform. It does not diagnose conditions, prescribe medication, or replace medical advice from a qualified clinician. All medical decisions remain with the clinic's doctors.
 Which country and laws does OrbiDesk AI operate under?
