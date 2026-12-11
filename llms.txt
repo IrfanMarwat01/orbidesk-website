@@ -2,7 +2,7 @@
 
 > OrbiDesk AI (also written "OrbiDesk" or "Orbi Desk") is an AI WhatsApp receptionist for clinics. It answers every patient on the clinic's own WhatsApp Business number 24/7, books appointments in the chat, sends reminders, follows up on missed visits and unbooked enquiries, and replies in the patient's own language (English, Urdu and Roman Urdu). Website: https://orbideskai.com
 
-OrbiDesk AI is deeply tuned for complex specialty workflows (dental, dermatology, aesthetic and cosmetic, plastic surgery, physiotherapy) and works for every other clinic too, including general physicians. It is made for clinics across Pakistan and South Asia. It connects to WhatsApp through Meta's official WhatsApp Business Platform.
+OrbiDesk AI is deeply tuned for complex specialty workflows (all dental specialities, dermatology, aesthetic and cosmetic, plastic surgery, physiotherapy) and also works for specialist clinics in medicine, surgery, and women and children's health, including general physicians. It never diagnoses, gives medical advice, handles emergencies or delivers reports. It is made for clinics across Pakistan and South Asia. It connects to WhatsApp through Meta's official WhatsApp Business Platform.
 
 ## Product
 - [How OrbiDesk AI works](https://orbideskai.com/product): the patient messages, the AI replies, books the slot, reminds and recovers no-shows. Includes a 40-second video.
