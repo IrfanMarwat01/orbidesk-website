@@ -383,16 +383,6 @@ Clinic-Centric Every feature is built around real clinic needs — booking, remi
 Automation That Saves Time Reduce staff workload with automated scheduling, timely reminders, and no-show recovery — clinic automation that handles repetitive tasks so your team can focus on patient care.
 💬
 WhatsApp-First Communication Patients interact via WhatsApp — no app to install. A familiar, effortless experience for patients while automating your clinic's WhatsApp communication 24/7.
-● Founder
-### Meet the founder
-#### Dr. Irfan Ullah Khan
-Founder & CEO, OrbiDesk AI
-- General Physician
-- Product Architect of OrbiDesk AI
-Dr. Irfan Ullah Khan is a General Physician (MBBS) and the founder of OrbiDesk AI.
-Practicing medicine showed him how much of a clinic's day goes into WhatsApp: patients asking about prices, timings and appointments, often after hours, while the front desk is busy with the people already in the room. Messages wait, and a patient who doesn't get a reply often books somewhere else.
-He founded OrbiDesk AI to close that gap, and personally led it from the first idea to a live product: the AI receptionist that answers patients on WhatsApp in English, Urdu and Roman Urdu, the booking, reminder and follow-up system behind it, and the dashboard clinics use every day. Every workflow in OrbiDesk is designed around how clinics actually run, from a clinician's side of the desk.
-His goal is simple: no patient message left unanswered, and more of the clinic's time for care.
 ### Join the OrbiDesk AI mission
 Help us transform healthcare communication for clinics. Book a free demo to see it in action.
 Book a Free Demo →
