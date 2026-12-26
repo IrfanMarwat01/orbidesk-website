@@ -18,3 +18,10 @@
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+
+# Keep the Cloudflare copies of the site out of Google, so only orbideskai.com is indexed.
+https://orbidesk-website.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.orbidesk-website.pages.dev/*
+  X-Robots-Tag: noindex
