@@ -289,62 +289,73 @@ It handles communication, bookings and follow-ups. It is not made to diagnose, g
 Use Cases — OrbiDesk AI for Dental, Derma & Every Clinic
 ● Use cases
 ## Tuned to your specialty
-OrbiDesk AI adapts to the way your specific clinic works — the questions patients ask, the appointments they book, and the follow-ups that protect your revenue.
+Find your specialty, and see if you know the problem. Each one comes with the way OrbiDesk solves it on WhatsApp.
 🦷 All Dental Speciality Clinics
 ✨ Dermatology Clinics
 💉 Aesthetics and Cosmetics Centers
 🪞 Plastic Surgery Clinics
 🦵 Physiotherapy Centers
 🦷 All dental speciality clinics
-#### Fill the chair, cut the no-shows
-Dental patients message at all hours to ask about cleanings, braces, pain, and pricing. OrbiDesk answers within seconds, books the slot, and reminds them before the visit — so fewer slots stay empty.
-Problem After-hours pain enquiries go unanswered until morning — and those patients often book elsewhere.
-OrbiDesk AI Solution A reply within seconds, a booked appointment, and a reminder before the visit — automatically.
+#### "I'll think about it" is not a no
+Implants, braces and veneers are big decisions. Patients rarely say no. They go home, get busy, and forget.
+Problem: You advise an implant. The patient says "I'll think about it" and never comes back. Your reception has no time to call, and a chatbot that only answers will wait for the patient to write first.
+OrbiDesk AI Solution: You save your advice once. OrbiDesk sends it to the patient on WhatsApp, reminds them on the days you choose, and books the visit when they say yes.
 OrbiDesk AI example conversation
-My tooth has been hurting since last night. Can I come in today?
-Sorry to hear that. We have 5:30 PM today with the dentist. Shall I book it?
-Yes please
-Booked ✅ Today, 5:30 PM. See you then.
-OrbiDesk AI example conversation
-Do you treat acne scars with laser?
-Yes. The doctor first checks your skin at a consultation. Thursday 4 PM or Saturday 12 PM?
-Saturday
-Done ✅ Saturday, 12 PM. I'll remind you a day before.
+OrbiDesk AI: Dr. Ahmed recommended an implant for you. Would you like to book it?
+Patient: I got busy and forgot. Saturday?
+OrbiDesk AI: Dr. Ahmed is free on Saturday at 12 PM. Shall I book it?
+Patient: Yes please
+OrbiDesk AI: Booked ✅ Saturday, 12 PM. I'll remind you a day before.
 ✨ Dermatology clinics
-#### Turn skin-care enquiries into consultations
-Derma clinics run on enquiries — acne, scars, laser, anti-ageing. OrbiDesk answers common questions from your knowledge base and turns interest into booked consultations before it goes cold.
-Problem Enquiries about acne or skin treatments cool off before busy staff can reply.
-OrbiDesk AI Solution Every enquiry answered within seconds and guided to a consultation.
+#### A photo at midnight should become a visit, not a guess
+Skin patients send pictures and expect an answer. A wrong word in your clinic's name can cost their trust, and yours.
+Problem: A patient sends a photo of a rash and asks "What is this?" If the AI guesses, it does so in your name. If nobody replies, the patient asks another clinic.
+OrbiDesk AI Solution: OrbiDesk is made not to judge photos. It thanks the patient, explains kindly that the doctor must examine the skin, and offers a real free time.
+OrbiDesk AI example conversation
+Patient: 📷 Photo What is this on my face?
+OrbiDesk AI: Thank you for the picture. The doctor needs to examine your skin properly. Would you like Thursday 4 PM or Saturday 12 PM?
+Patient: Thursday
+OrbiDesk AI: Booked ✅ Thursday, 4 PM with the skin doctor.
 💉 Aesthetics and cosmetics centers
-#### High-value bookings, handled with care
-Aesthetic patients expect fast, discreet, confident answers. OrbiDesk responds within seconds to enquiries about treatments and pricing, follows up on unbooked enquiries, and books consultations — while keeping every conversation on-brand.
-Problem High-intent leads are lost to slow replies and a busy front desk.
-OrbiDesk AI Solution Immediate, professional responses that protect premium bookings, day and night.
+#### They ask "Price?" and then go silent
+You pay for ads, the messages come, and most of the work starts after the first answer.
+Problem: A patient asks the price of fillers, gets the answer, and disappears. You paid for that enquiry. Nobody writes to them again, because everybody is busy with the next one.
+OrbiDesk AI Solution: OrbiDesk follows up politely, at most three times. When they ask for results, it sends your own before and after photos, and then it books the visit.
 OrbiDesk AI example conversation
-I'm interested in lip fillers but want to keep it private.
-Of course. Would you like a consultation with the doctor this week?
-Friday evening?
-Friday 6 PM is free. Shall I book it?
-OrbiDesk AI example conversation
-What is recovery like after rhinoplasty?
-It differs for each person, so the surgeon explains it at your consultation. Want me to book one?
-Yes, next week
-Booked ✅ Tuesday, 3 PM with the surgeon.
+OrbiDesk AI: You asked about lip fillers. Do you have any other question, or shall I find you a time?
+Patient: Can I see some results?
+OrbiDesk AI: Here are before and after photos from our clinic 📷
+Patient: Nice! Friday evening?
+OrbiDesk AI: Friday 6 PM is free. Shall I book it?
 🪞 Plastic surgery clinics
-#### Guide high-consideration patients to consultation
-Plastic-surgery patients research carefully and ask detailed questions about procedures, recovery, and pricing before they commit. OrbiDesk responds within seconds and discreetly, follows up if they don't book, and books the consultation — so high-value enquiries never slip away.
-Problem Detailed procedure enquiries sit unanswered for hours; high-value leads drift to competitors.
-OrbiDesk AI Solution Discreet, informative replies within seconds that guide patients toward a booked consultation.
-🦵 Physiotherapy centers
-#### Keep every session on track
-Physio depends on recurring sessions. OrbiDesk books the next appointment, sends reminders to keep patients on their plan, and re-engages anyone who drops off — protecting both outcomes and revenue.
-Problem Patients skip sessions and quietly fall out of their treatment plan.
-OrbiDesk AI Solution Automated reminders and follow-ups keep patients on plan and coming back.
+#### The question only you can answer, while you are operating
+Surgery patients ask serious questions before they trust you. One weak answer, and they go on to the next surgeon.
+Problem: A patient from Dubai asks how many days to stay after rhinoplasty. You are in theatre. The usual answer is "Our team will contact you", and then nobody does.
+OrbiDesk AI Solution: OrbiDesk sends the question to your WhatsApp. You answer once, between two operations. The patient gets it in the same chat, and one tap saves it for the next patient.
 OrbiDesk AI example conversation
-I missed yesterday's session. Can I reschedule?
-No problem. Wednesday 6 PM or Thursday 11 AM?
-Thursday
-Moved ✅ Thursday, 11 AM. Keep going, you're doing well!
+Patient: I live in Dubai. How many days must I stay after rhinoplasty?
+OrbiDesk AI: I don't have this saved with me, but I've asked the clinic team and I'll let you know right here.
+OrbiDesk AI: The doctor says: please plan to stay 8 days, so he can remove the splint himself.
+Patient: Perfect. I'd like a consultation next month
+OrbiDesk AI: Tuesday 5th, 3 PM is free with the surgeon. Shall I book it?
+🦵 Physiotherapy centers
+#### The pain is less, so the patient stops coming
+A treatment plan only works when it is finished. Many patients leave when they feel a little better.
+Problem: You plan 10 sessions. After session 4 the pain is less, and the patient stops. Weeks later the pain is back, and they say physiotherapy didn't work.
+OrbiDesk AI Solution: OrbiDesk remembers every next session. It reminds the patient before it is due, writes to them after a missed visit, and books the new time in the chat.
+OrbiDesk AI example conversation
+OrbiDesk AI: We missed you today for session 5. Shall we find a new time?
+Patient: Sorry, I was stuck at the office. Tomorrow after 6?
+OrbiDesk AI: 6:30 PM is free tomorrow. Shall I book it?
+Patient: Yes
+OrbiDesk AI: Booked ✅ Tomorrow, 6:30 PM. Session 5 of 10.
+### Already using a chatbot or AI agent? Do you know these problems?
+- Problem: It offers a time when the doctor is on leave. OrbiDesk AI Solution: OrbiDesk checks each doctor's shifts, leave, holidays and daily limit before it offers a time.
+- Problem: It says "Our team will contact you", and nobody does. OrbiDesk AI Solution: OrbiDesk asks you on WhatsApp and brings your answer back to the patient in the same chat.
+- Problem: It books an implant for a patient nobody has examined. OrbiDesk AI Solution: You choose which treatments need a check-up first. OrbiDesk explains it kindly and books the check-up.
+- Problem: It tells every patient the same price, whichever doctor they choose. OrbiDesk AI Solution: Each doctor has their own price and visit length. The patient hears the right one.
+- Problem: It asks for name, age and city until the patient gives up. OrbiDesk AI Solution: OrbiDesk notices when questions annoy a patient, stops asking, and makes the booking.
+- Problem: An unhappy patient writes, and you find out from a bad review. OrbiDesk AI Solution: You write a rule in your own words, such as "patient is not happy with the result". OrbiDesk alerts you on WhatsApp.
 ● Specialist clinics
 ### Works for specialist clinics too
 OrbiDesk answers patients on WhatsApp, books consultations, review visits and tests, sends reminders, and recalls patients who are due back. It runs on your clinic's own services, prices, doctors and hours.
