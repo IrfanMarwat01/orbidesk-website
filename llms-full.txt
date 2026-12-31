@@ -124,6 +124,25 @@ Setup is guided and needs no technical knowledge. You add your clinic details, d
 See OrbiDesk AI handle your clinic's WhatsApp live. Book a free demo, then try it free for 15 days.
 Book a Free Demo →
 
+### The booking is only the beginning
+
+- Doesn't know? It asks you. Your patient isn't left with "someone will contact you". You reply once, on your own WhatsApp. Save it with one tap. The next patient gets the answer directly.
+- Turns your check-up into treatment. You save what you recommend. OrbiDesk stays in touch until the patient decides. You choose the reminder days. It stops when the patient books or declines.
+- Keeps long treatments going. Laser, root canal, implants, physiotherapy: each next session is remembered. The reminder follows the gap you set for each session.
+- Follows up a missed visit. No awkward phone call from your reception. The patient gets a kind message and a new time. Quiet hours are respected, so nobody is woken at night.
+- Shows your own results. Patients want to see your work before they decide. OrbiDesk sends the photos you uploaded. You upload your own work. Links to stock photo sites are refused.
+- Knows each doctor separately. Every doctor has their own treatments, price, visit length, shifts and leave. The patient hears the right price, and gets a time that is really free.
+
+### 8 questions to ask any WhatsApp AI for clinics
+
+- Does it know when each of my doctors is really free? Yes. It checks shifts, leave, holidays, daily limits and the length of the treatment before it offers a time.
+- What does my patient get when it doesn't know the answer? Your answer. It asks you on WhatsApp and passes your reply on in the same chat.
+- Will it book a check-up first when a treatment needs one? Yes. You decide for which treatments, for example root canal, implants or braces.
+- Does it write to a patient who missed the visit? Yes, by itself, with an offer to book a new time.
+- Does it remember who is due for session 2? Yes. It reminds the patient when the session is due and books it when they reply.
+- Does it follow up on the treatment I recommended? Yes. The patient gets your recommendation on WhatsApp, and reminders on the days you choose.
+- Can a patient change the time with one message? Yes. The visit moves if that time is free, and the old time opens for another patient.
+- Can I test it before my patients use it? Yes. You can practise with your own AI receptionist. Nothing is sent on WhatsApp.
 
 ---
 
@@ -190,78 +209,76 @@ Book a Free Demo →
 
 Features — OrbiDesk AI | AI WhatsApp Receptionist for Clinics
 ● Features
-## Powerful features for modern clinics
-Every tool your clinic needs to automate WhatsApp patient communication, reduce missed appointments, and grow your practice in one AI receptionist.
-Book a Free Demo →
-● The complete toolkit
-### Everything OrbiDesk AI does for your clinic
-💬
-AI WhatsApp Receptionist Answers every patient on your clinic's WhatsApp, day and night, using your clinic's own information.
-24/7
-🎙️
-Voice Notes Understands patients' voice notes and replies in text, or with a natural voice note on plans that include it.
-Text & voice
-🌐
-English, Urdu & Roman Urdu Replies in the patient's own language and follows them when they switch in the middle of a chat.
-Auto-detected
-📅
-Appointment Booking Patients book, reschedule or cancel in the chat. The AI checks real availability before it confirms anything.
-Real availability
-👥
-Multi-Doctor Scheduling Each doctor has their own hours, treatments, prices and appointment lengths, plus leave days and clinic holidays the AI respects.
-Per-doctor settings
-🔔
-Appointment Reminders A reminder one day before and two hours before each visit, in English or Urdu, using WhatsApp-approved message templates.
-1 day + 2 hours
-📋
-Preparation Notes Sends each treatment's preparation instructions before the visit, so patients arrive ready.
-Before the visit
-🩹
-Recovery Check-ins & Reviews Checks on patients a few days after treatment, and asks patients for a review.
-After the visit
-📲
-No-Show Follow-up When a visit is marked as missed, the patient gets a friendly message offering a new time.
-Automatic rebooking offer
-🔁
-Patient Recall Reminds patients when their next check-up is due, for example six months after their last visit. You choose the interval.
-Brings patients back
-💡
-Enquiry Follow-up If a patient asked about a treatment but didn't book, OrbiDesk follows up a few hours later.
-Fewer lost enquiries
-🛎️
-Asks You When It Doesn't Know When it doesn't know an answer, it asks you on WhatsApp. You reply once, the patient gets it in the same chat, and it can be saved for next time.
+## Everything OrbiDesk does, explained simply
 
-Next Session Reminders For treatments done in several sessions, the patient is reminded before the next one is due, and the AI books it when they reply.
+From the first WhatsApp message to the finished treatment.
 
-Doctor's Questions Before Booking Each doctor can set questions, such as allergies or pregnancy. The AI asks them before it books and saves the answers with the visit.
+### Answers your patients
 
-Escalation to Your Team You decide when a person should step in. OrbiDesk alerts your chosen staff on WhatsApp with a short summary.
-Your rules
-📚
-Clinic Knowledge Base Add documents, PDFs, text or your website. The AI answers from your clinic's real information, with your own prices.
-Answers from your facts
-📊
-Dashboard & Analytics Every conversation, appointment and patient in one place, with analytics and CSV export.
-One dashboard
-🔒
-Private by Design Each clinic's data is kept separate. Staff see only their own clinic, and every dashboard request is checked.
-Clinic-level isolation
-💬
-#### A receptionist that never clocks out
-OrbiDesk holds natural, on-brand conversations on WhatsApp — answering questions, remembering patient history, sensing sentiment, and guiding patients to a booking. It works from your clinic's own knowledge, so it sounds like your front desk, only faster and always available.
-Answers in seconds, 24/7
-Remembers patient history & context
-Asks you on WhatsApp when it doesn't know an answer
-Per-doctor slots, leave days & holidays
-Reminders & automated follow-ups
-No-show follow-up & patient recall
-💸
-#### Fill the day, protect the revenue
-Booking, reminders, follow-ups and recall work together as one system: appointments get the right length for each doctor, reminders help patients show up, and follow-ups bring back patients who slipped away, so more conversations become visits.
-### See every feature on your clinic's WhatsApp
-Book a free demo and we'll show you exactly how OrbiDesk AI fits your workflow.
-Book a Free Demo →
+Day and night, from your own information.
 
+- Replies in seconds, 24/7: Answers every patient who writes to your clinic's WhatsApp, also at night, on Sundays and on holidays. Example: A patient asks a price at 11 PM and has the answer before opening another chat.
+- English, Urdu and Roman Urdu: Replies in the language the patient writes in, and changes when the patient changes. Example: "Fees kitni hai?" gets a Roman Urdu answer.
+- Understands voice notes: Patients can speak instead of typing. The reply is text, or a voice note on plans that include it. Example: An older patient sends a voice note and gets a clear answer.
+- Your prices, your facts: You add your treatments and prices, and documents (PDF, Word, text) or your website. The AI answers from these. Example: "Do you have parking?" is answered from what you added.
+- Shows your own results: When a patient asks for results, it sends the photos or videos you uploaded for that treatment. Stock photo links are refused. Example: "Any before and after pictures?" Your own pictures arrive in the chat.
+- Answers questions about your doctors: It knows the qualifications, experience and short introduction you add for each doctor. Example: "Is the doctor FCPS?" gets an answer from the doctor's own page.
+- Asks you when it doesn't know: It doesn't leave the patient waiting without a word. It asks you on WhatsApp, you reply once, and the patient gets your answer in the same chat. One tap saves it for next time. Example: "Can I pay for braces monthly?" You reply "Yes, 3 payments". The patient gets it politely, in their language.
+- Replies when patients call: OrbiDesk doesn't take voice calls. A patient who calls your WhatsApp number gets a message at once, inviting them to type or send a voice note. Example: A call during surgery becomes a chat, and the chat can become a booking.
+- Knows who is not a patient: When a supplier, a salesperson or a wrong number writes, the AI doesn't push an appointment and doesn't count them as a new enquiry. Example: A medical rep writes. Your list of new patients stays clean.
+
+### Books the right visit
+
+The right doctor, the right length, a time that is really free.
+
+- Books, changes and cancels in the chat: The patient doesn't need an app, a form or a phone call. Example: "Can't come today. Saturday at 5?" The visit moves, and the old time is free for another patient.
+- Checks real free times: It follows each doctor's shifts, leave, daily limit and your clinic holidays before it offers a time. Example: Your doctor is on leave on Friday. The AI offers the next free day.
+- Knows each doctor separately: Every doctor has their own treatments, price and visit length. Example: Laser with one doctor takes 30 minutes, with another 45. Each is booked for the right time.
+- Check-up first, when you want it: For treatments that need an examination, such as root canal, implants or braces, it books the check-up first. Example: "I want an implant." The AI explains kindly and books the check-up.
+- Your questions before the booking: Each doctor can set questions. The AI asks them before it books and saves the answers with the visit. Example: "Are you pregnant or breastfeeding?" is asked before a laser session, not after the patient arrives.
+- Separate consultation and treatment hours: Keep mornings for check-ups and evenings for procedures. Each can have its own daily limit. Example: No check-up lands in the middle of your procedure time.
+- Time to prepare the room: Set a gap after each treatment. The doctor is kept free for cleaning and set-up. Example: 15 minutes stay free after every implant.
+- General check-up, ready from day one: Patients who don't know which treatment they need can still book a visit. Example: "I just want to see the doctor" becomes a booked check-up.
+
+### Before and after the visit
+
+Patients come prepared, and feel looked after.
+
+- Two reminders: One day before and two hours before the visit, in English or Urdu. The patient can change the time by replying. Example: A patient who had forgotten remembers in time, or moves the visit.
+- Preparation notes: Your instructions for the treatment go out before the visit. Example: "Please come without make-up" arrives a day before the skin treatment.
+- Messages for changes you make: When your clinic books, moves or cancels a visit in the dashboard, the patient is told on WhatsApp. Example: You move a visit to 6 PM. The patient gets the new time.
+- Recovery check-in: A few days after a treatment, it asks the patient how they are feeling. Example: Three days after an extraction: "How are you feeling?"
+- Review requests: After a completed visit it can send your review link. You switch it on, and a patient is asked at most once in 90 days. Example: A happy patient taps "Write a review".
+
+### Brings patients back
+
+Most visits are not lost on purpose. They are forgotten.
+
+- Missed visits: When a patient misses a visit, OrbiDesk writes to them and offers a new time. Example: Missed at 4 PM, message the same evening, booked again for Friday.
+- Next sessions: For treatments in several sessions, the patient is reminded when the next one is due, and the AI books it when they reply. Example: Laser session 1 is done. Four weeks later session 2 is booked.
+- Treatments you recommended: After a check-up you save your recommendation. The patient gets it on WhatsApp, with reminders after 3 and 10 days if it isn't booked. You can change the days. Example: You recommend a root canal. Three days later the patient replies "Yes, book it".
+- Patients who asked but didn't book: OrbiDesk follows up on its own, at most three times and never too close together. Example: Asked about fillers on Monday, booked on Tuesday.
+- Check-ups after months: If you switch it on, past patients are invited back after the time you choose. Example: Six months after cleaning: "It is time for your check-up".
+- Quiet hours: Automatic messages wait until morning. Patients who write at night still get their answer. Example: No reminder wakes a patient at 2 AM.
+
+### You see everything
+
+OrbiDesk does the work. You can look in at any time.
+
+- One dashboard: Chats, appointments, patients, new enquiries and follow-ups in one place. The appointment list updates by itself. Example: A visit booked in the chat appears on your screen moments later.
+- Treatment plan for each patient: See what was recommended, what is booked and what is still open. Example: You open a patient and see: session 2 booked, session 3 next.
+- Reports you can use: Bookings, busiest hours, how patients feel, and how many recommended treatments were booked. Example: You see that most patients write between 8 and 11 PM.
+- Follow-ups, and who came back: Every missed visit and unbooked enquiry is listed, with whether the patient came back. Example: You see which patients returned, and what is still open.
+- Alerts by your own rules: Write in your own words when you want to be told. The AI recognises the meaning in English, Urdu and Roman Urdu, and alerts you on WhatsApp. Example: Your rule: "patient has swelling after treatment". You get an alert with a short summary.
+- Step into any chat: Write to the patient yourself, with photos or files. If you forget to hand the chat back, the AI takes over again after 2 hours. Example: You answer one special case, and the AI continues.
+- Practise before your patients write: Chat with your own AI receptionist first. Nothing is sent on WhatsApp. Example: You ask it your ten hardest questions before going live.
+- Several branches: Each branch has its own doctors, hours and appointments. Use one WhatsApp number for all, or one for each. Switched on for you on request. Example: A patient writes, chooses the nearest branch, and books there.
+- Your records, ready to download: Export appointments, chats and enquiries as a file. Example: Your accountant gets the month's appointments in one file.
+- Each clinic kept separate: Your patients' data is kept apart from every other clinic, and each dashboard request is checked. Example: Another clinic can't open your patients or chats.
+
+### What OrbiDesk is not made for
+
+It handles communication, bookings and follow-ups. It is not made to diagnose, give medical advice, judge medical photos, handle emergencies or take voice calls. Medical decisions stay with the doctor.
 
 ---
 
@@ -441,7 +458,19 @@ Which country and laws does OrbiDesk AI operate under?
 OrbiDesk AI is a Pakistan-based platform and operates under Pakistani law. Billing is processed in PKR (Pakistani Rupees) and contracts are governed by Pakistan's commercial regulations.
 ### Features & Capabilities
 What can the AI receptionist actually do on WhatsApp?
-It replies to patient enquiries, books, reschedules and cancels appointments against real availability, sends reminders and preparation notes, checks in after treatment, follows up on missed visits and unbooked enquiries, reminds patients when a check-up is due, and alerts your team when your escalation rules are met.
+It answers patients in their language, books, moves and cancels visits in the doctor's real free times, asks your own questions before a booking, sends reminders and preparation notes, and checks in after treatment. It follows up on missed visits, on treatments you recommended and on patients who asked but didn't book, and reminds patients when the next session is due. When it doesn't know an answer, it asks you on WhatsApp.
+Can it manage treatments done in several sessions?
+Yes. You set the number of sessions and the gap between them. When a session is done, the patient is reminded when the next one is due, and the AI books it when they reply.
+
+What if a treatment needs a check-up first?
+You decide which treatments need one, for example root canal, implants or braces. The AI then books the check-up first. After it, you save the treatment you recommend, and the patient can book it on WhatsApp.
+
+Can I test the AI before my patients use it?
+Yes. The dashboard has a practice chat where you write as a patient would. Nothing is sent on WhatsApp, and the practice visits are deleted automatically.
+
+Can I answer a patient myself?
+Yes. You can step into any chat from the dashboard. If you forget to hand it back, the AI takes over again 2 hours after your last reply.
+
 Does OrbiDesk AI support multiple languages?
 Yes. OrbiDesk AI replies in English, Urdu and Roman Urdu, in the same language the patient uses. It also understands voice notes.
 How fast does the AI respond to patients?
