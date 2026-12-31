@@ -18,7 +18,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/space-grotesk-v1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-v1.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/orbidesk.css?v=3">
+<link rel="stylesheet" href="/orbidesk.css?v=4">
 <style>
   .faqcat{max-width:820px;margin:0 auto 42px}
   .faqcat h2{font-size:24px;margin-bottom:16px}
@@ -91,7 +91,11 @@
   <!-- Features -->
   <div class="faqcat">
     <h2><span class="accent">Features &amp; Capabilities</span></h2>
-    <details class="qa"><summary>What can the AI receptionist actually do on WhatsApp?</summary><div class="a">It replies to patient enquiries, books, reschedules and cancels appointments against real availability, sends reminders and preparation notes, checks in after treatment, follows up on missed visits and unbooked enquiries, reminds patients when a check-up is due, and alerts your team when your escalation rules are met.</div></details>
+    <details class="qa"><summary>What can the AI receptionist actually do on WhatsApp?</summary><div class="a">It answers patients in their language, books, moves and cancels visits in the doctor's real free times, asks your own questions before a booking, sends reminders and preparation notes, and checks in after treatment. It follows up on missed visits, on treatments you recommended and on patients who asked but didn't book, and reminds patients when the next session is due. When it doesn't know an answer, it asks you on WhatsApp.</div></details>
+    <details class="qa"><summary>Can it manage treatments done in several sessions?</summary><div class="a">Yes. You set the number of sessions and the gap between them. When a session is done, the patient is reminded when the next one is due, and the AI books it when they reply.</div></details>
+    <details class="qa"><summary>What if a treatment needs a check-up first?</summary><div class="a">You decide which treatments need one, for example root canal, implants or braces. The AI then books the check-up first. After it, you save the treatment you recommend, and the patient can book it on WhatsApp.</div></details>
+    <details class="qa"><summary>Can I test the AI before my patients use it?</summary><div class="a">Yes. The dashboard has a practice chat where you write as a patient would. Nothing is sent on WhatsApp, and the practice visits are deleted automatically.</div></details>
+    <details class="qa"><summary>Can I answer a patient myself?</summary><div class="a">Yes. You can step into any chat from the dashboard. If you forget to hand it back, the AI takes over again 2 hours after your last reply.</div></details>
     <details class="qa"><summary>Does OrbiDesk AI support multiple languages?</summary><div class="a">Yes. OrbiDesk AI replies in English, Urdu and Roman Urdu, in the same language the patient uses. It also understands voice notes.</div></details>
     <details class="qa"><summary>How fast does the AI respond to patients?</summary><div class="a">Replies usually arrive in well under half a minute, 24 hours a day, 7 days a week, including nights, weekends and holidays.</div></details>
     <details class="qa"><summary>Can the AI book appointments by itself?</summary><div class="a">Yes. OrbiDesk AI handles end-to-end booking: it checks doctor availability, matches the requested procedure to the correct duration, blocks the time slot, confirms with the patient, and writes the appointment to the clinic's dashboard automatically.</div></details>
@@ -219,7 +223,39 @@
    "name": "What can the AI receptionist actually do on WhatsApp?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "It replies to patient enquiries, books, reschedules and cancels appointments against real availability, sends reminders and preparation notes, checks in after treatment, follows up on missed visits and unbooked enquiries, reminds patients when a check-up is due, and alerts your team when your escalation rules are met."
+    "text": "It answers patients in their language, books, moves and cancels visits in the doctor's real free times, asks your own questions before a booking, sends reminders and preparation notes, and checks in after treatment. It follows up on missed visits, on treatments you recommended and on patients who asked but didn't book, and reminds patients when the next session is due. When it doesn't know an answer, it asks you on WhatsApp."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can it manage treatments done in several sessions?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. You set the number of sessions and the gap between them. When a session is done, the patient is reminded when the next one is due, and the AI books it when they reply."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What if a treatment needs a check-up first?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "You decide which treatments need one, for example root canal, implants or braces. The AI then books the check-up first. After it, you save the treatment you recommend, and the patient can book it on WhatsApp."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I test the AI before my patients use it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The dashboard has a practice chat where you write as a patient would. Nothing is sent on WhatsApp, and the practice visits are deleted automatically."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I answer a patient myself?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. You can step into any chat from the dashboard. If you forget to hand it back, the AI takes over again 2 hours after your last reply."
    }
   },
   {
