@@ -70,7 +70,7 @@ Clinics lose bookings every day to slow replies, missed calls, and no-shows. You
 ● Features
 ### One AI receptionist, every clinic task
 💬
-AI WhatsApp Receptionist Human-like conversations that handle enquiries, bookings and questions 24/7.
+AI WhatsApp Receptionist Notices when a patient is confused, upset or in a hurry, and answers in the right way. Day and night.
 📅
 Smart Appointment Booking Real-time availability, confirmations, and rescheduling without staff.
 🔔
@@ -219,6 +219,7 @@ Day and night, from your own information.
 
 - Replies in seconds, 24/7: Answers every patient who writes to your clinic's WhatsApp, also at night, on Sundays and on holidays. Example: A patient asks a price at 11 PM and has the answer before opening another chat.
 - English, Urdu and Roman Urdu: Replies in the language the patient writes in, and changes when the patient changes. Example: "Fees kitni hai?" gets a Roman Urdu answer.
+- Notices how the patient feels: It reads the mood of a message before it answers: simpler words for a confused patient, the earliest time for one in a hurry, kind words for one who is upset. Example: "I still don't understand, what will happen?" The next answer is shorter and simpler.
 - Understands voice notes: Patients can speak instead of typing. The reply is text, or a voice note on plans that include it. Example: An older patient sends a voice note and gets a clear answer.
 - Your prices, your facts: You add your treatments and prices, and documents (PDF, Word, text) or your website. The AI answers from these. Example: "Do you have parking?" is answered from what you added.
 - Shows your own results: When a patient asks for results, it sends the photos or videos you uploaded for that treatment. Stock photo links are refused. Example: "Any before and after pictures?" Your own pictures arrive in the chat.
@@ -236,6 +237,7 @@ The right doctor, the right length, a time that is really free.
 - Knows each doctor separately: Every doctor has their own treatments, price and visit length. Example: Laser with one doctor takes 30 minutes, with another 45. Each is booked for the right time.
 - Check-up first, when you want it: For treatments that need an examination, such as root canal, implants or braces, it books the check-up first. Example: "I want an implant." The AI explains kindly and books the check-up.
 - Your questions before the booking: Each doctor can set questions. The AI asks them before it books and saves the answers with the visit. Example: "Are you pregnant or breastfeeding?" is asked before a laser session, not after the patient arrives.
+- Stops when a patient is tired of questions: If the patient gets annoyed by questions, the AI stops asking and makes the booking. You see what was not answered. Example: "Itne sawal kyun? Just book it." The visit is booked.
 - Separate consultation and treatment hours: Keep mornings for check-ups and evenings for procedures. Each can have its own daily limit. Example: No check-up lands in the middle of your procedure time.
 - Time to prepare the room: Set a gap after each treatment. The doctor is kept free for cleaning and set-up. Example: 15 minutes stay free after every implant.
 - General check-up, ready from day one: Patients who don't know which treatment they need can still book a visit. Example: "I just want to see the doctor" becomes a booked check-up.
@@ -394,17 +396,13 @@ PKR 0
 per month
 Assumes 30% of missed conversations become bookings. An estimate, not a guarantee.
 ● Why OrbiDesk AI
-### Why clinics choose OrbiDesk
-🤖
-A fully autonomous AI receptionist. Your team steps in only when your rules say so.
-💬
-Works directly on WhatsApp — no new app needed.
-✨
-Follows up on missed visits and unbooked enquiries automatically.
-🕐
-Handles bookings 24/7 without human staff.
-🛡️
-Designed specifically for clinics — not generic AI tools.
+### It understands your patient, not only the message
+- Notices how the patient feels. It reads the mood of a message before it answers, then replies in the way that patient needs. The answer fits the person, not only the question.
+- Knows when to stop asking. If your patient gets annoyed by questions, OrbiDesk stops and makes the booking. You don't lose a patient over a form.
+- Tells you what matters to you. Write in your own words when you want to know. It looks for the meaning, not only the exact words. You hear about a problem early, while you can still solve it.
+- Remembers what you advised. Save your recommendation once. When the patient writes again, OrbiDesk already knows it. Your advice isn't forgotten after the patient goes home.
+- Asks you instead of guessing. When your information has no answer, it asks you on WhatsApp. Your reply goes to the patient in the same chat. The patient gets your answer, not a guess. One tap saves it for next time.
+- Stays until the treatment is finished. The booking isn't the end. OrbiDesk keeps in touch with your patient afterwards. The treatments you plan aren't simply forgotten.
 ### See OrbiDesk AI in action
 See how OrbiDesk AI runs your clinic automatically, in real time. Book a free demo and we'll tailor a plan to your clinic.
 Book a Demo →

@@ -190,6 +190,8 @@ footer a:hover{color:var(--aqua)}
 .mpanel a:hover,.mpanel a.active{background:var(--mist);color:var(--teal-deep)}
 @media(max-width:900px){.mnav{display:block}}
 @media(max-width:520px){.navcta .btn-primary{padding:10px 14px;font-size:13.5px}.brand{font-size:18px}}
+.brand,.navcta .btn{white-space:nowrap}
+@media(max-width:400px){nav .wrap{padding:0 16px}nav .brand{gap:8px;font-size:16.5px}.navcta{gap:8px}.navcta .btn-primary{padding:10px 13px;font-size:13px}}
 /* Example conversations (Use Cases) */
 .chatcard{width:100%;max-width:420px;margin:0 auto;background:#0e2b46;border-radius:22px;padding:10px;box-shadow:var(--shadow)}
 .chead{background:#075E54;border-radius:16px 16px 0 0;padding:11px 14px;display:flex;gap:10px;align-items:center;color:#fff;font-weight:600;font-size:13.5px;line-height:1.2}
@@ -300,3 +302,7 @@ dialog.vidmodal .vidwrap{box-shadow:0 40px 120px -20px rgba(0,0,0,.7)}
 .fcard p:not(.eg){margin-bottom:0}
 .honest{max-width:860px;margin:0 auto;text-align:center;background:var(--mist);border:1px solid var(--line);border-radius:22px;padding:36px 32px}.honest h2{font-size:26px;margin-bottom:12px}.honest p{color:var(--slate);font-size:16.5px}
 @media(max-width:700px){h2.title{font-size:31px}.ghead h2.title{font-size:27px}}
+
+/* 31 Dec 2026: why OrbiDesk (mood rows) */
+.mm{list-style:none;display:grid;gap:8px}.mm li{background:#fff;border-radius:12px;padding:10px 13px;border-left:4px solid var(--teal)}.mm li:nth-child(2){border-color:#D97706}.mm li:nth-child(3){border-color:#DB5A7A}
+.mm b{display:block;font-size:14.5px;color:var(--navy)}.mm span{font-size:14px;color:var(--slate)}
