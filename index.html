@@ -16,10 +16,9 @@
 <meta name="theme-color" content="#0A2540">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/orbidesk.css?v=2">
+<link rel="preload" href="/fonts/space-grotesk-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/orbidesk.css?v=3">
 <style>
   :root{
     --navy:#0A2540;--ink:#0B1F33;--teal:#1B94A6;--teal-deep:#0F6E7D;--aqua:#22D3EE;
@@ -79,10 +78,10 @@
   @keyframes spin{to{transform:rotate(360deg)}}
   .node{position:absolute;background:rgba(9,30,51,.8);backdrop-filter:blur(8px);border:1px solid rgba(34,211,238,.26);border-radius:11px;padding:8px 11px;font-size:11.5px;color:#DCEAF1;display:flex;align-items:center;gap:7px;box-shadow:0 8px 22px -10px rgba(0,0,0,.6);white-space:nowrap}
   .node i{width:7px;height:7px;border-radius:50%}
-  .n1{top:2px;left:46%}.n2{top:40%;right:-10px}.n3{bottom:24px;right:8%}.n4{bottom:6px;left:12%}.n5{top:38%;left:-14px}
+  .n1{top:2px;left:46%}.n2{top:40%;right:-10px}.n3{bottom:92px;right:-20px}.n4{bottom:0;left:34%}.n5{top:38%;left:-14px}
 
   .doctor{position:absolute;left:6px;bottom:0;width:210px;height:300px;z-index:2;filter:drop-shadow(0 22px 40px rgba(0,0,0,.45))}
-  .docbadge{position:absolute;left:150px;bottom:150px;background:#fff;color:var(--ink);border-radius:12px;padding:8px 11px;font-size:11.5px;box-shadow:var(--shadow);z-index:5;display:flex;gap:8px;align-items:center;animation:bob 4.4s ease-in-out infinite}
+  .docbadge{position:absolute;left:22px;bottom:26px;background:#fff;color:var(--ink);border-radius:12px;padding:8px 11px;font-size:11.5px;box-shadow:var(--shadow);z-index:5;display:flex;gap:8px;align-items:center;animation:bob 4.4s ease-in-out infinite}
   .docbadge .g{width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 3px rgba(37,211,102,.2)}
 
   .phone{position:relative;width:238px;height:372px;border-radius:30px;background:#0e2b46;border:1px solid rgba(255,255,255,.1);box-shadow:0 26px 64px -18px rgba(0,0,0,.7);padding:11px;z-index:3;margin-left:70px}
@@ -92,11 +91,12 @@
   .ptop .who small{display:block;color:#bfe6d8;font-weight:400;font-size:10px}
   .chat{background:#0b3b30;height:calc(100% - 38px);border-radius:0 0 22px 22px;padding:13px 11px;display:flex;flex-direction:column;gap:8px;overflow:hidden}
   .bubble{max-width:83%;padding:8px 11px;border-radius:12px;font-size:11.5px;line-height:1.35;opacity:0;transform:translateY(8px);animation:pop .5s forwards}
-  .b-in{background:#12463a;color:#e8fff6;align-self:flex-start;border-bottom-left-radius:4px}
-  .b-out{background:#1f7d5f;color:#eafff6;align-self:flex-end;border-bottom-right-radius:4px}
+  /* the patient's own phone: her messages right, the clinic's left */
+  .b-in{background:#1f7d5f;color:#eafff6;align-self:flex-end;border-bottom-right-radius:4px}
+  .b-out{background:#12463a;color:#e8fff6;align-self:flex-start;border-bottom-left-radius:4px}
   .b1{animation-delay:.6s}.b2{animation-delay:1.5s}.b3{animation-delay:2.5s}.b4{animation-delay:3.7s}
   @keyframes pop{to{opacity:1;transform:translateY(0)}}
-  .typing{align-self:flex-end;background:#1f7d5f;border-radius:12px;padding:9px 12px;display:flex;gap:4px;opacity:0;animation:pop .4s 3.1s forwards,fadeout .3s 3.6s forwards}
+  .typing{margin-bottom:-31px;align-self:flex-start;background:#12463a;border-radius:12px;padding:9px 12px;display:flex;gap:4px;opacity:0;animation:pop .4s 3.1s forwards,fadeout .3s 3.6s forwards}
   .typing i{width:5px;height:5px;border-radius:50%;background:#bfeedd;animation:bounce 1s infinite}
   .typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
   @keyframes bounce{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-4px)}}
@@ -104,7 +104,7 @@
   .floatcard{position:absolute;background:rgba(255,255,255,.97);color:var(--ink);border-radius:13px;padding:10px 12px;font-size:11.5px;box-shadow:0 16px 40px -14px rgba(0,0,0,.5);z-index:4;display:flex;align-items:center;gap:9px}
   .floatcard .ic{width:29px;height:29px;border-radius:9px;display:grid;place-items:center;font-size:14px}
   .fc-book{top:20px;right:-14px;animation:bob 4s ease-in-out infinite}
-  .fc-rev{bottom:60px;right:-24px;animation:bob 4.6s ease-in-out infinite .6s}
+  .fc-rev{bottom:-26px;right:-24px;animation:bob 4.6s ease-in-out infinite .6s}
   @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
   .floatcard b{display:block;font-size:12px}.floatcard small{color:var(--slate)}
 
@@ -218,7 +218,7 @@
   footer a{display:block;padding:5px 0;color:#9DB6C4}
   footer a:hover{color:var(--aqua)}
   .fbtm{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:#6E8698}
-  @media(max-width:900px){.fcols{grid-template-columns:1fr 1fr}.hero .wrap{grid-template-columns:1fr;padding:48px 24px}.hero h1{font-size:40px}.ps{grid-template-columns:1fr}.stage{height:440px}}
+  @media(max-width:900px){.fcols{grid-template-columns:1fr 1fr}.hero .wrap{grid-template-columns:1fr;padding:48px 24px}.hero h1{font-size:40px}.ps{grid-template-columns:1fr}.stage{height:440px;margin:34px 0 30px}}
 
   .note{background:#FFF7E6;border:1px solid #F3D98B;color:#7a5b12;font-size:13px;padding:10px 16px;text-align:center}
 </style>
@@ -311,16 +311,16 @@
       <!-- id badge -->
       <rect x="120" y="196" width="20" height="26" rx="3" fill="url(#bg)"/><rect x="123" y="200" width="14" height="4" rx="2" fill="#fff" opacity=".85"/>
     </svg>
-    <div class="docbadge"><span class="g"></span> Works alongside <b>your team</b></div>
+    <div class="docbadge"><span class="g"></span> Works <b>by itself, 24/7</b></div>
 
     <div class="phone">
-      <div class="ptop"><div class="av" style="background:linear-gradient(145deg,#23795d,#164e3c);display:grid;place-items:center" aria-hidden="true"><svg viewBox="0 0 100 100" width="66%" height="66%"><path d="M79.89 47.39 A30 30 0 1 1 52.61 20.11" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/><circle cx="71.21" cy="28.79" r="7.5" fill="#8fe3bf"/></svg></div><div class="who">OrbiDesk AI <small>online · replies in seconds</small></div></div>
+      <div class="ptop"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div class="who">Your Clinic <small>online · replies in seconds</small></div></div>
       <div class="chat">
-        <div class="bubble b-in b1">Hi, do you have a slot with the dermatologist this week?</div>
-        <div class="bubble b-out b2">Yes! The dermatologist has Wed 10:00 AM or Thu 4:30 PM. Which suits you? 😊</div>
+        <div class="bubble b-in b1">Any slot with the dermatologist this week?</div>
+        <div class="bubble b-out b2">Yes! Wed 10:00 AM or Thu 4:30 PM. Which suits you? 😊</div>
         <div class="bubble b-in b3">Wednesday 10 please</div>
         <div class="typing"><i></i><i></i><i></i></div>
-        <div class="bubble b-out b4">Booked ✅ Wed 10:00 AM with the dermatologist. I'll remind you a day before.</div>
+        <div class="bubble b-out b4">Booked ✅ Wed 10:00 AM. I'll remind you a day before.</div>
       </div>
     </div>
     <div class="floatcard fc-book"><div class="ic" style="background:rgba(27,148,166,.15);color:var(--teal-deep)">📅</div><div><b>Appointment booked</b><small>Dermatology — 10:00 AM</small></div></div>
@@ -334,7 +334,7 @@
     <div class="vcard"><div class="vic" style="background:rgba(37,211,102,.14)">💬</div><div class="vtext"><b>Never miss a patient</b><p>Every WhatsApp message answered in seconds, day or night.</p></div></div>
     <div class="vcard"><div class="vic" style="background:rgba(27,148,166,.14)">📅</div><div class="vtext"><b>Books 24/7</b><p>Appointments confirmed in the chat, no staff needed.</p></div></div>
     <div class="vcard"><div class="vic" style="background:rgba(16,185,129,.14)">💸</div><div class="vtext"><b>Recovers revenue</b><p>Wins back no-shows and cold leads automatically.</p></div></div>
-    <div class="vcard"><div class="vic" style="background:rgba(34,211,238,.14)">🌐</div><div class="vtext"><b>Speaks every language</b><p>Replies in each patient's own language, switching automatically.</p></div></div>
+    <div class="vcard"><div class="vic" style="background:rgba(34,211,238,.14)">🌐</div><div class="vtext"><b>Urdu, Roman Urdu, English</b><p>Replies in the language each patient writes in, and switches when they do.</p></div></div>
     <div class="vcard"><div class="vic" style="background:rgba(245,166,35,.16)">🩺</div><div class="vtext"><b>Built for clinics</b><p>Designed around how clinics book, remind and follow up.</p></div></div>
   </div>
   <div class="vdots" id="vdots"><i></i><i></i><i></i><i></i><i></i></div>
@@ -359,8 +359,8 @@
     <div class="pcard sol"><h3>With OrbiDesk AI</h3>
       <div class="pline"><span class="c">✓</span> Human-like replies within seconds, 24/7 on WhatsApp</div>
       <div class="pline"><span class="c">✓</span> Appointments booked automatically, around the clock</div>
-      <div class="pline"><span class="c">✓</span> Smart reminders slash no-shows</div>
-      <div class="pline"><span class="c">✓</span> Every lead engaged the moment it arrives</div>
+      <div class="pline"><span class="c">✓</span> Automatic reminders before every visit</div>
+      <div class="pline"><span class="c">✓</span> Every enquiry answered within seconds</div>
     </div>
   </div>
 </div></section>
@@ -383,8 +383,8 @@
   <div class="fgrid">
     <div class="fcard"><div class="fic">💬</div><b>AI WhatsApp Receptionist</b><p>Human-like conversations that handle enquiries, bookings and questions 24/7.</p></div>
     <div class="fcard"><div class="fic">📅</div><b>Smart Appointment Booking</b><p>Real-time availability, confirmations, and rescheduling without staff.</p></div>
-    <div class="fcard"><div class="fic">🔔</div><b>Automated Reminders</b><p>Automatically sends reminders to patients to prevent no-shows and revenue loss.</p></div>
-    <div class="fcard"><div class="fic">💸</div><b>Follow-ups &amp; Recall</b><p>Follows up on missed visits and unbooked enquiries, and reminds patients when their next check-up is due.</p></div>
+    <div class="fcard"><div class="fic">🔔</div><b>Automated Reminders</b><p>A reminder one day and two hours before the visit, so fewer patients forget.</p></div>
+    <div class="fcard"><div class="fic">💸</div><b>Follow-ups &amp; Recall</b><p>Follows up on missed visits and unbooked enquiries, and brings patients back when their next session or check-up is due.</p></div>
     <div class="fcard"><div class="fic">🌐</div><b>Multilingual AI</b><p>Automatically replies in the patient's language, and switches the moment the patient changes theirs — all within the same chat.</p></div>
     <div class="fcard"><div class="fic">📊</div><b>Analytics &amp; Knowledge Base</b><p>Add docs, PDFs, and text about your clinic — then see all your operations and stats inside the same Admin Dashboard.</p></div>
   </div>
@@ -468,7 +468,7 @@
 <!-- FINAL CTA -->
 <section class="s"><div class="wrap"><div class="final">
   <h2>Never miss another patient</h2>
-  <p>See OrbiDesk AI handle your clinic's WhatsApp live. Book a free demo today.</p>
+  <p>See OrbiDesk AI handle your clinic's WhatsApp live. Book a free demo, then try it free for 15 days.</p>
   <a class="btn btn-primary" style="font-size:16px;padding:15px 32px" href="/contact#book">Book a Free Demo →</a>
 </div></div></section>
 
@@ -620,7 +620,7 @@
     "Multilingual: English, Urdu and Roman Urdu",
     "Knowledge base from clinic documents",
     "Analytics dashboard",
-    "Handoff to clinic staff"
+    "Asks the clinic on WhatsApp when it doesn't know an answer"
    ],
    "publisher": {
     "@id": "https://orbideskai.com/#org"
@@ -629,7 +629,7 @@
     "@type": "Offer",
     "url": "https://orbideskai.com/pricing",
     "availability": "https://schema.org/InStock",
-    "description": "Plans tailored to each clinic; book a free demo."
+    "description": "Plans tailored to each clinic; book a free demo, then try it free for 15 days."
    }
   }
  ]
