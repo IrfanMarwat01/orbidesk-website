@@ -306,3 +306,11 @@ dialog.vidmodal .vidwrap{box-shadow:0 40px 120px -20px rgba(0,0,0,.7)}
 /* 31 Dec 2026: why OrbiDesk (mood rows) */
 .mm{list-style:none;display:grid;gap:8px}.mm li{background:#fff;border-radius:12px;padding:10px 13px;border-left:4px solid var(--teal)}.mm li:nth-child(2){border-color:#D97706}.mm li:nth-child(3){border-color:#DB5A7A}
 .mm b{display:block;font-size:14.5px;color:var(--navy)}.mm span{font-size:14px;color:var(--slate)}
+
+/* 31 Dec 2026: cards never grow wider than the screen; a wide table wraps instead of pushing its card */
+.sgrid>*,.qgrid>*,.qcard>div,.mock>*,.fcard,.split>*,.spcard{min-width:0}
+.mock{min-width:0}.mb,.scard h3,.scard p{overflow-wrap:break-word}
+@media(max-width:700px){.sgrid,.qgrid{grid-template-columns:minmax(0,1fr)}.md th,.md td{white-space:normal;padding:8px 6px}.md td:nth-child(2):not([colspan]),.md td:nth-child(3){white-space:nowrap}}
+@media(max-width:350px){nav .brand{font-size:15px;gap:6px}nav .logo{width:32px;height:32px}.navcta{gap:6px}.navcta .btn-primary{padding:9px 11px;font-size:12.5px}nav .wrap{padding:0 12px}.vcard{padding:14px 16px!important;gap:12px!important}}
+@media(max-width:420px){.mb:has(.mph){max-width:100%;align-self:stretch}.mph{min-width:0}}
+@media(min-width:401px) and (max-width:450px){nav .wrap{padding:0 18px}.navcta{gap:9px}nav .brand{gap:9px;font-size:17px}}
