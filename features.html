@@ -16,7 +16,9 @@
 <meta name="theme-color" content="#0A2540">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/orbidesk.css">
+<link rel="preload" href="/fonts/space-grotesk-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-v1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/orbidesk.css?v=3">
 <style>
   .chip{display:inline-block;margin-top:12px;font-size:11.5px;font-weight:600;letter-spacing:.02em;color:var(--teal-deep);background:rgba(27,148,166,.1);border:1px solid rgba(27,148,166,.18);padding:5px 11px;border-radius:999px}
   .fcard{display:flex;flex-direction:column}
@@ -67,7 +69,7 @@
   <a class="btn btn-primary" href="/contact#book">Book a Free Demo →</a>
 </div></header>
 
-<!-- FULL FEATURE GRID (all 16) -->
+<!-- FULL FEATURE GRID (all 18) -->
 <section class="s"><div class="wrap">
   <div class="center"><span class="eyebrow">● The complete toolkit</span><h2 class="title">Everything OrbiDesk AI does for your clinic</h2></div>
   <div class="grid g3">
@@ -82,8 +84,11 @@
     <div class="fcard"><div class="fic">📲</div><b>No-Show Follow-up</b><p>When a visit is marked as missed, the patient gets a friendly message offering a new time.</p><span class="chip">Automatic rebooking offer</span></div>
     <div class="fcard"><div class="fic">🔁</div><b>Patient Recall</b><p>Reminds patients when their next check-up is due, for example six months after their last visit. You choose the interval.</p><span class="chip">Brings patients back</span></div>
     <div class="fcard"><div class="fic">💡</div><b>Enquiry Follow-up</b><p>If a patient asked about a treatment but didn't book, OrbiDesk follows up a few hours later.</p><span class="chip">Fewer lost enquiries</span></div>
+    <div class="fcard"><div class="fic">🙋</div><b>Asks You When It Doesn't Know</b><p>When it doesn't know an answer, it asks you on WhatsApp. You reply once, the patient gets it in the same chat, and it can be saved for next time.</p><span class="chip">Answered once</span></div>
+    <div class="fcard"><div class="fic">🗓️</div><b>Next Session Reminders</b><p>For treatments done in several sessions, the patient is reminded before the next one is due, and the AI books it when they reply.</p><span class="chip">Until treatment is finished</span></div>
+    <div class="fcard"><div class="fic">📝</div><b>Doctor's Questions Before Booking</b><p>Each doctor can set questions, such as allergies or pregnancy. The AI asks them before it books and saves the answers with the visit.</p><span class="chip">Set per doctor</span></div>
     <div class="fcard"><div class="fic">🛎️</div><b>Escalation to Your Team</b><p>You decide when a person should step in. OrbiDesk alerts your chosen staff on WhatsApp with a short summary.</p><span class="chip">Your rules</span></div>
-    <div class="fcard"><div class="fic">📚</div><b>Clinic Knowledge Base</b><p>Add documents, PDFs, text or your website. The AI answers from your clinic's real information and doesn't make up prices or promises.</p><span class="chip">Answers from your facts</span></div>
+    <div class="fcard"><div class="fic">📚</div><b>Clinic Knowledge Base</b><p>Add documents, PDFs, text or your website. The AI answers from your clinic's real information, with your own prices.</p><span class="chip">Answers from your facts</span></div>
     <div class="fcard"><div class="fic">📊</div><b>Dashboard &amp; Analytics</b><p>Every conversation, appointment and patient in one place, with analytics and CSV export.</p><span class="chip">One dashboard</span></div>
     <div class="fcard"><div class="fic">🔒</div><b>Private by Design</b><p>Each clinic's data is kept separate. Staff see only their own clinic, and every dashboard request is checked.</p><span class="chip">Clinic-level isolation</span></div>
 
@@ -101,7 +106,7 @@
     <div class="visual">
       <div class="kv"><i style="background:var(--wa)"></i> Answers in seconds, 24/7</div>
       <div class="kv"><i style="background:var(--aqua)"></i> Remembers patient history &amp; context</div>
-      <div class="kv"><i style="background:var(--emerald)"></i> Escalates to your team / owner when needed</div>
+      <div class="kv"><i style="background:var(--emerald)"></i> Asks you on WhatsApp when it doesn't know an answer</div>
     </div>
   </div>
 </div></section>
@@ -116,8 +121,8 @@
     </div>
     <div class="txt">
       <div class="fic" style="width:52px;height:52px;border-radius:14px;background:rgba(16,185,129,.12);display:grid;place-items:center;font-size:24px;margin-bottom:16px">💸</div>
-      <h3>Fill the calendar, protect the revenue</h3>
-      <p>Booking, reminders, follow-ups and recall work together as one system: appointments get the right length for each doctor, reminders cut no-shows, and follow-ups bring back patients who slipped away, so more conversations become visits.</p>
+      <h3>Fill the day, protect the revenue</h3>
+      <p>Booking, reminders, follow-ups and recall work together as one system: appointments get the right length for each doctor, reminders help patients show up, and follow-ups bring back patients who slipped away, so more conversations become visits.</p>
     </div>
   </div>
 </div></section>

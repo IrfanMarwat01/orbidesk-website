@@ -2,7 +2,8 @@
    OrbiDesk AI — Shared Design System (locked tokens)
    One rule set inherited by every page. Mirrors the approved Home page.
    ========================================================================== */
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@font-face{font-family:'Space Grotesk';src:url(/fonts/space-grotesk-v1.woff2) format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:'Inter';src:url(/fonts/inter-v1.woff2) format('woff2');font-weight:100 900;font-display:swap}
 
 :root{
   --navy:#0A2540;--ink:#0B1F33;--teal:#1B94A6;--teal-deep:#0F6E7D;--aqua:#22D3EE;
@@ -196,8 +197,9 @@ footer a:hover{color:var(--aqua)}
 .chead .av{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--teal),var(--aqua));display:grid;place-items:center;color:#06202f;font-weight:700;font-size:12px}
 .cbody{background:#0b3b30;border-radius:0 0 16px 16px;padding:14px 12px;display:flex;flex-direction:column;gap:9px;min-height:240px}
 .cb{max-width:84%;padding:9px 12px;border-radius:12px;font-size:13.5px;line-height:1.4}
-.cb-in{background:#12463a;color:#e8fff6;align-self:flex-start;border-bottom-left-radius:4px}
-.cb-out{background:#1f7d5f;color:#eafff6;align-self:flex-end;border-bottom-right-radius:4px}
+/* the patient's own phone: her messages right, the clinic's left */
+  .cb-in{background:#1f7d5f;color:#eafff6;align-self:flex-end;border-bottom-right-radius:4px}
+.cb-out{background:#12463a;color:#e8fff6;align-self:flex-start;border-bottom-left-radius:4px}
 /* Accessibility */
 a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--aqua);outline-offset:2px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal,.reveal-up,.bubble,.vcard{opacity:1!important;transform:none!important}}
