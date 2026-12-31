@@ -28,7 +28,9 @@
   .ucimg{width:100%;height:360px;object-fit:cover;border-radius:20px;box-shadow:var(--shadow);display:block}
   @media(max-width:900px){.ucimg{height:240px}}
   .painwin{display:flex;flex-direction:column;gap:12px;margin-top:20px;max-width:520px}
-  .pw{border-radius:12px;padding:13px 15px;font-size:14px;line-height:1.5}
+  .pw{border-radius:12px;padding:14px 16px;font-size:15px;line-height:1.55}
+  .botp{padding:16px;gap:12px}.botp .pw{margin:0}.botp .pw.pain{font-weight:600}.botp .pw.win{flex:1}
+  @media(max-width:900px){.split.flip .txt{order:-1}}
   .pw .m{display:block;font-family:'Space Grotesk';font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
   .pw.pain{background:#FDECEC;color:#7d2b2e;border:1px solid #F6D5D6}
   .pw.pain .m{color:#C0413F}
@@ -75,7 +77,7 @@
 <header class="pagehero"><div class="wrap">
   <span class="eyebrow">● Use cases</span>
   <h1>Tuned to <span class="accent">your specialty</span></h1>
-  <p>OrbiDesk AI adapts to the way your specific clinic works — the questions patients ask, the appointments they book, and the follow-ups that protect your revenue.</p>
+  <p>Find your specialty, and see if you know the problem. Each one comes with the way OrbiDesk solves it on WhatsApp.</p>
   <div class="uchero-strip">
     <div class="uchip"><span class="e">🦷</span><b>All Dental Speciality Clinics</b></div>
     <div class="uchip"><span class="e">✨</span><b>Dermatology Clinics</b></div>
@@ -90,30 +92,30 @@
   <div class="split reveal">
     <div class="txt">
       <span class="eyebrow" style="margin-bottom:14px">🦷 All dental speciality clinics</span>
-      <h3>Fill the chair, cut the no-shows</h3>
-      <p>Dental patients message at all hours to ask about cleanings, braces, pain, and pricing. OrbiDesk answers within seconds, books the slot, and reminds them before the visit — so fewer slots stay empty.</p>
+      <h3>“I’ll think about it” is not a no</h3>
+      <p>Implants, braces and veneers are big decisions. Patients rarely say no. They go home, get busy, and forget.</p>
       <div class="treat"><span class="tl">Popular treatments</span><span class="tch">Implants</span><span class="tch">Braces and clear aligners</span><span class="tch">Veneers</span><span class="tch">Smile makeovers</span></div>
       <div class="painwin">
-        <div class="pw pain"><span class="m">Problem</span>After-hours pain enquiries go unanswered until morning — and those patients often book elsewhere.</div>
-        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>A reply within seconds, a booked appointment, and a reminder before the visit — automatically.</div>
+        <div class="pw pain"><span class="m">Problem</span>You advise an implant. The patient says "I'll think about it" and never comes back. Your reception has no time to call, and a chatbot that only answers will wait for the patient to write first.</div>
+        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>You save your advice once. OrbiDesk sends it to the patient on WhatsApp, reminds them on the days you choose, and books the visit when they say yes.</div>
       </div>
     </div>
-    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: dental"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-in">My tooth has been hurting since last night. Can I come in today?</div><div class="cb cb-out">Sorry to hear that. We have 5:30 PM today with the dentist. Shall I book it?</div><div class="cb cb-in">Yes please</div><div class="cb cb-out">Booked ✅ Today, 5:30 PM. See you then.</div></div></div>
+    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: dental"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-out">Dr. Ahmed recommended an implant for you. Would you like to book it?</div><div class="cb cb-in">I got busy and forgot. Saturday?</div><div class="cb cb-out">Dr. Ahmed is free on Saturday at 12 PM. Shall I book it?</div><div class="cb cb-in">Yes please</div><div class="cb cb-out">Booked ✅ Saturday, 12 PM. I'll remind you a day before.</div></div></div>
   </div>
 </div></section>
 
 <!-- DERMATOLOGY -->
 <section class="s mist"><div class="wrap">
   <div class="split flip reveal">
-    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: dermatology"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-in">Do you treat acne scars with laser?</div><div class="cb cb-out">Yes. The doctor first checks your skin at a consultation. Thursday 4 PM or Saturday 12 PM?</div><div class="cb cb-in">Saturday</div><div class="cb cb-out">Done ✅ Saturday, 12 PM. I'll remind you a day before.</div></div></div>
+    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: dermatology"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-in">📷 Photo<br>What is this on my face?</div><div class="cb cb-out">Thank you for the picture. The doctor needs to examine your skin properly. Would you like Thursday 4 PM or Saturday 12 PM?</div><div class="cb cb-in">Thursday</div><div class="cb cb-out">Booked ✅ Thursday, 4 PM with the skin doctor.</div></div></div>
     <div class="txt">
       <span class="eyebrow" style="margin-bottom:14px">✨ Dermatology clinics</span>
-      <h3>Turn skin-care enquiries into consultations</h3>
-      <p>Derma clinics run on enquiries — acne, scars, laser, anti-ageing. OrbiDesk answers common questions from your knowledge base and turns interest into booked consultations before it goes cold.</p>
+      <h3>A photo at midnight should become a visit, not a guess</h3>
+      <p>Skin patients send pictures and expect an answer. A wrong word in your clinic's name can cost their trust, and yours.</p>
       <div class="treat"><span class="tl">Popular treatments</span><span class="tch">Laser treatments</span><span class="tch">Hair restoration and hair transplant</span><span class="tch">Acne and scar care</span><span class="tch">Pigmentation</span></div>
       <div class="painwin">
-        <div class="pw pain"><span class="m">Problem</span>Enquiries about acne or skin treatments cool off before busy staff can reply.</div>
-        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>Every enquiry answered within seconds and guided to a consultation.</div>
+        <div class="pw pain"><span class="m">Problem</span>A patient sends a photo of a rash and asks "What is this?" If the AI guesses, it does so in your name. If nobody replies, the patient asks another clinic.</div>
+        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>OrbiDesk is made not to judge photos. It thanks the patient, explains kindly that the doctor must examine the skin, and offers a real free time.</div>
       </div>
     </div>
   </div>
@@ -124,30 +126,30 @@
   <div class="split reveal">
     <div class="txt">
       <span class="eyebrow" style="margin-bottom:14px">💉 Aesthetics and cosmetics centers</span>
-      <h3>High-value bookings, handled with care</h3>
-      <p>Aesthetic patients expect fast, discreet, confident answers. OrbiDesk responds within seconds to enquiries about treatments and pricing, follows up on unbooked enquiries, and books consultations — while keeping every conversation on-brand.</p>
+      <h3>They ask “Price?” and then go silent</h3>
+      <p>You pay for ads, the messages come, and most of the work starts after the first answer.</p>
       <div class="treat"><span class="tl">Popular treatments</span><span class="tch">Botox and fillers</span><span class="tch">Laser hair removal</span><span class="tch">Skin rejuvenation</span></div>
       <div class="painwin">
-        <div class="pw pain"><span class="m">Problem</span>High-intent leads are lost to slow replies and a busy front desk.</div>
-        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>Immediate, professional responses that protect premium bookings, day and night.</div>
+        <div class="pw pain"><span class="m">Problem</span>A patient asks the price of fillers, gets the answer, and disappears. You paid for that enquiry. Nobody writes to them again, because everybody is busy with the next one.</div>
+        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>OrbiDesk follows up politely, at most three times. When they ask for results, it sends your own before and after photos, and then it books the visit.</div>
       </div>
     </div>
-    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: cosmetic"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-in">I'm interested in lip fillers but want to keep it private.</div><div class="cb cb-out">Of course. Would you like a consultation with the doctor this week?</div><div class="cb cb-in">Friday evening?</div><div class="cb cb-out">Friday 6 PM is free. Shall I book it?</div></div></div>
+    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: cosmetic"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-out">You asked about lip fillers. Do you have any other question, or shall I find you a time?</div><div class="cb cb-in">Can I see some results?</div><div class="cb cb-out">Here are before and after photos from our clinic 📷</div><div class="cb cb-in">Nice! Friday evening?</div><div class="cb cb-out">Friday 6 PM is free. Shall I book it?</div></div></div>
   </div>
 </div></section>
 
 <!-- PLASTIC SURGERY -->
 <section class="s mist"><div class="wrap">
   <div class="split flip reveal">
-    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: plastic surgery"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-in">What is recovery like after rhinoplasty?</div><div class="cb cb-out">It differs for each person, so the surgeon explains it at your consultation. Want me to book one?</div><div class="cb cb-in">Yes, next week</div><div class="cb cb-out">Booked ✅ Tuesday, 3 PM with the surgeon.</div></div></div>
+    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: plastic surgery"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-in">I live in Dubai. How many days must I stay after rhinoplasty?</div><div class="cb cb-out">I don't have this saved with me, but I've asked the clinic team and I'll let you know right here.</div><div class="cb cb-out">The doctor says: please plan to stay 8 days, so he can remove the splint himself.</div><div class="cb cb-in">Perfect. I'd like a consultation next month</div><div class="cb cb-out">Tuesday 5th, 3 PM is free with the surgeon. Shall I book it?</div></div></div>
     <div class="txt">
       <span class="eyebrow" style="margin-bottom:14px">🪞 Plastic surgery clinics</span>
-      <h3>Guide high-consideration patients to consultation</h3>
-      <p>Plastic-surgery patients research carefully and ask detailed questions about procedures, recovery, and pricing before they commit. OrbiDesk responds within seconds and discreetly, follows up if they don't book, and books the consultation — so high-value enquiries never slip away.</p>
+      <h3>The question only you can answer, while you are operating</h3>
+      <p>Surgery patients ask serious questions before they trust you. One weak answer, and they go on to the next surgeon.</p>
       <div class="treat"><span class="tl">Popular treatments</span><span class="tch">Rhinoplasty</span><span class="tch">Liposuction</span><span class="tch">Body contouring</span><span class="tch">Hair transplant</span></div>
       <div class="painwin">
-        <div class="pw pain"><span class="m">Problem</span>Detailed procedure enquiries sit unanswered for hours; high-value leads drift to competitors.</div>
-        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>Discreet, informative replies within seconds that guide patients toward a booked consultation.</div>
+        <div class="pw pain"><span class="m">Problem</span>A patient from Dubai asks how many days to stay after rhinoplasty. You are in theatre. The usual answer is "Our team will contact you", and then nobody does.</div>
+        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>OrbiDesk sends the question to your WhatsApp. You answer once, between two operations. The patient gets it in the same chat, and one tap saves it for the next patient.</div>
       </div>
     </div>
   </div>
@@ -158,16 +160,30 @@
   <div class="split reveal">
     <div class="txt">
       <span class="eyebrow" style="margin-bottom:14px">🦵 Physiotherapy centers</span>
-      <h3>Keep every session on track</h3>
-      <p>Physio depends on recurring sessions. OrbiDesk books the next appointment, sends reminders to keep patients on their plan, and re-engages anyone who drops off — protecting both outcomes and revenue.</p>
+      <h3>The pain is less, so the patient stops coming</h3>
+      <p>A treatment plan only works when it is finished. Many patients leave when they feel a little better.</p>
       <div class="treat"><span class="tl">Popular treatments</span><span class="tch">Rehab session packages</span><span class="tch">Post-operative rehab</span></div>
       <div class="painwin">
-        <div class="pw pain"><span class="m">Problem</span>Patients skip sessions and quietly fall out of their treatment plan.</div>
-        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>Automated reminders and follow-ups keep patients on plan and coming back.</div>
+        <div class="pw pain"><span class="m">Problem</span>You plan 10 sessions. After session 4 the pain is less, and the patient stops. Weeks later the pain is back, and they say physiotherapy didn't work.</div>
+        <div class="pw win"><span class="m">OrbiDesk AI Solution</span>OrbiDesk remembers every next session. It reminds the patient before it is due, writes to them after a missed visit, and books the new time in the chat.</div>
       </div>
     </div>
-    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: physiotherapy"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-in">I missed yesterday's session. Can I reschedule?</div><div class="cb cb-out">No problem. Wednesday 6 PM or Thursday 11 AM?</div><div class="cb cb-in">Thursday</div><div class="cb cb-out">Moved ✅ Thursday, 11 AM. Keep going, you're doing well!</div></div></div>
+    <div class="chatcard" role="img" aria-label="Example WhatsApp conversation: physiotherapy"><div class="chead"><div class="av" style="background:#e6f4ee" aria-hidden="true">🩺</div><div>Your Clinic<small>example conversation</small></div></div><div class="cbody"><div class="cb cb-out">We missed you today for session 5. Shall we find a new time?</div><div class="cb cb-in">Sorry, I was stuck at the office. Tomorrow after 6?</div><div class="cb cb-out">6:30 PM is free tomorrow. Shall I book it?</div><div class="cb cb-in">Yes</div><div class="cb cb-out">Booked ✅ Tomorrow, 6:30 PM. Session 5 of 10.</div></div></div>
   </div>
+</div></section>
+
+<!-- ALREADY USING A CHATBOT -->
+<section class="s night" id="chatbot"><div class="wrap">
+  <div class="center"><span class="eyebrow">● Already using a chatbot or AI agent?</span><h2 class="title">Do you know these problems?</h2><p class="lead">Answering is the easy part. These are the moments when a clinic loses patients.</p></div>
+  <div class="sgrid">
+    <div class="scard botp"><div class="pw pain"><span class="m">Problem</span>It offers a time when the doctor is on leave.</div><div class="pw win"><span class="m">OrbiDesk AI Solution</span>OrbiDesk checks each doctor's shifts, leave, holidays and daily limit before it offers a time.</div></div>
+    <div class="scard botp"><div class="pw pain"><span class="m">Problem</span>It says "Our team will contact you", and nobody does.</div><div class="pw win"><span class="m">OrbiDesk AI Solution</span>OrbiDesk asks you on WhatsApp and brings your answer back to the patient in the same chat.</div></div>
+    <div class="scard botp"><div class="pw pain"><span class="m">Problem</span>It books an implant for a patient nobody has examined.</div><div class="pw win"><span class="m">OrbiDesk AI Solution</span>You choose which treatments need a check-up first. OrbiDesk explains it kindly and books the check-up.</div></div>
+    <div class="scard botp"><div class="pw pain"><span class="m">Problem</span>It tells every patient the same price, whichever doctor they choose.</div><div class="pw win"><span class="m">OrbiDesk AI Solution</span>Each doctor has their own price and visit length. The patient hears the right one.</div></div>
+    <div class="scard botp"><div class="pw pain"><span class="m">Problem</span>It asks for name, age and city until the patient gives up.</div><div class="pw win"><span class="m">OrbiDesk AI Solution</span>OrbiDesk notices when questions annoy a patient, stops asking, and makes the booking.</div></div>
+    <div class="scard botp"><div class="pw pain"><span class="m">Problem</span>An unhappy patient writes, and you find out from a bad review.</div><div class="pw win"><span class="m">OrbiDesk AI Solution</span>You write a rule in your own words, such as "patient is not happy with the result". OrbiDesk alerts you on WhatsApp.</div></div>
+  </div>
+  <p class="sfoot">Ask to see any of these live in your free demo. <a href="/contact#book">Book a Free Demo →</a></p>
 </div></section>
 
 <!-- SPECIALIST CLINICS (11 Dec 2026) -->
